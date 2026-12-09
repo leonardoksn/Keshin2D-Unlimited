@@ -1,0 +1,7 @@
+{
+  "uuid": "keshin2d-helper@local",
+  "name": "Keshin2D Helper",
+  "description": "Mantém a janela flutuante do Keshin2D sempre no topo e expõe a posição do cursor por D-Bus.",
+  "shell-version": ["48", "49", "50"],
+  "version": 1
+}

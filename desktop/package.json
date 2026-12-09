@@ -1,0 +1,16 @@
+{
+  "name": "keshin2d-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Janela flutuante (transparente, sempre no topo) para o Keshin2D",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron . --no-sandbox --ozone-platform=wayland"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0"
+  },
+  "dependencies": {
+    "dbus-next": "^0.10.2"
+  }
+}
